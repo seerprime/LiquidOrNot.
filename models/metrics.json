@@ -1,0 +1,29 @@
+{
+  "best_model": "XGBoost",
+  "macro_f1": 0.9034,
+  "rf_macro_f1": 0.8724,
+  "xgb_macro_f1": 0.9034,
+  "feature_importances": {
+    "LCR": 0.4535,
+    "LDR": 0.1957,
+    "npl_ratio": 0.0794,
+    "total_liabilities_musd": 0.0584,
+    "total_assets_musd": 0.0394,
+    "hqla_musd": 0.0331,
+    "total_deposits_musd": 0.0292,
+    "tier1_capital_ratio": 0.0287,
+    "non_performing_loans_musd": 0.0218,
+    "tier1_capital_musd": 0.0174,
+    "asset_coverage_ratio": 0.0139,
+    "total_loans_musd": 0.0139,
+    "risk_weighted_assets_musd": 0.0129,
+    "net_cash_outflows_30d_musd": 0.0027
+  },
+  "class_distribution": {
+    "Low": 92,
+    "Medium": 78,
+    "High": 70
+  },
+  "n_train": 180,
+  "n_test": 60
+}
